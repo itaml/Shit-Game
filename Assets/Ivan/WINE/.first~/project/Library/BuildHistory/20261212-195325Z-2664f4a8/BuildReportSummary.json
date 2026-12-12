@@ -1,0 +1,28 @@
+{
+    "Version": 2,
+    "BuildContentOptions": [
+        "None"
+    ],
+    "BuildManifestHash": "00000000000000000000000000000000",
+    "BuildName": "Sunpress Vineyard",
+    "BuildOptions": [
+        "None"
+    ],
+    "BuildProfilePath": "",
+    "BuildResult": 1,
+    "BuildResultName": "Succeeded",
+    "BuildSessionGUID": "2664f4a8f837841019201792ca64a656",
+    "BuildStartedAt": "2026-12-12T19:53:25.0047300Z",
+    "BuildType": 1,
+    "BuildTypeName": "Player",
+    "ContentSourceBuildSessionGUID": "00000000000000000000000000000000",
+    "OutputPath": "/Users/ivan/GAMEDEV/SHITWORK/SHITWORK_UNITY/Shit-Game/Assets/Ivan/WINE/.first~/project/Build/Sunpress Vineyard.app",
+    "Platform": 2,
+    "PlatformName": "StandaloneOSX",
+    "Subtarget": 2,
+    "SubtargetName": "Player",
+    "TotalErrors": 0,
+    "TotalSizeBytes": 78336613,
+    "TotalTimeMs": 80731,
+    "TotalWarnings": 5
+}

@@ -1,0 +1,11 @@
+{
+  "voxel": 0.2, "meshWorkers": 8, "colliderBudget": 4,
+  "shovelRadius": 0.76, "vacuumRadius": 0.44, "drillRadius": 1.05, "gravityRadius": 1.35,
+  "shovelDelay": 0.62, "vacuumDelay": 0.15, "drillDelay": 0.34, "gravityDelay": 1.0,
+  "vacuumCapacity": 12, "suction": 85, "grabForce": 155, "gravityForce": 1300,
+  "hopperCapacity": 24, "processingRate": 0.8, "bagVolume": 3, "bagPrice": 16,
+  "outputLimit": 4, "chunkLimit": 44, "clearanceRequired": 0.65,
+  "rawPerCubicMeter": 1, "compressedYield": 2, "fossilYield": 3,
+  "televisionPrice": 65, "safePrice": 190,
+  "prices": [65, 175, 260, 440, 590, 760, 1250]
+}
